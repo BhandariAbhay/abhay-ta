@@ -136,11 +136,6 @@ export const productBrands: ProductBrand[] = [
         ],
       },
       {
-        name: 'Face recognition devices',
-        description: 'Contactless face recognition terminals for attendance.',
-        details: ['Installation and employee enrolment'],
-      },
-      {
         name: 'Face + Fingerprint devices',
         description: 'Terminals that read both face and fingerprint.',
         details: ['Installation and employee enrolment'],
