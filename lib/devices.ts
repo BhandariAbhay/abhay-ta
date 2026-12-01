@@ -123,4 +123,83 @@ export const deviceCategories: DeviceCategory[] = [
       },
     ],
   },
+  {
+    brand: 'essl',
+    slug: 'face-fingerprint-devices',
+    title: 'Face + Fingerprint devices',
+    description:
+      'Terminals that read both face and fingerprint for attendance and door access, with a brochure for each model.',
+    devices: [
+      {
+        name: 'MB20',
+        type: 'Face + fingerprint',
+        summary:
+          'Multi-biometric time attendance and access control with face, fingerprint, RFID and password verification.',
+        specs: [
+          '500 faces and 2,000 fingerprints',
+          '1,000 users and 50,000 transactions',
+          'TCP/IP and USB-host',
+          'Identification in under 1 second',
+        ],
+        brochure: '/brochures/essl/mb20.pdf',
+        image: '/products/essl/mb20.jpg',
+      },
+      {
+        name: 'MB160',
+        type: 'Face + fingerprint',
+        summary:
+          'Multi-biometric time attendance and access control with a 2.8-inch screen and a camera for photo ID.',
+        specs: [
+          '1,500 faces, 2,000 fingerprints and 2,000 ID cards',
+          '1,00,000 transactions',
+          'TCP/IP and USB-host, optional GPRS',
+          'Verification in 0.5 seconds or less',
+        ],
+        brochure: '/brochures/essl/mb160.pdf',
+        image: '/products/essl/mb160.jpg',
+      },
+      {
+        name: 'SilkBio-101TC',
+        type: 'Face + fingerprint',
+        summary:
+          'Multi-biometric attendance and access control with a touch keypad, fake face detection and a built-in backup battery.',
+        specs: [
+          '2,000 faces, 3,000 fingerprints and 3,000 ID cards',
+          '1,00,000 transactions',
+          'TCP/IP and USB-host, optional Wi-Fi',
+          'Built-in 2000 mAh backup battery',
+        ],
+        brochure: '/brochures/essl/silkbio-101tc.pdf',
+        image: '/products/essl/silkbio-101tc.jpg',
+      },
+      {
+        name: 'SFace900',
+        type: 'Face + fingerprint',
+        summary:
+          'Multi-biometric attendance and access control with a 4.3-inch touch screen and detection of a real face versus a photo.',
+        specs: [
+          '3,000 faces, 4,000 fingerprints and 10,000 cards',
+          '1,00,000 logs',
+          'TCP/IP and USB host',
+          'Optional Wi-Fi, 3G and 2000 mAh backup battery',
+        ],
+        brochure: '/brochures/essl/sface900.pdf',
+        image: '/products/essl/sface900.jpg',
+      },
+      {
+        name: 'uFace-302',
+        type: 'Face + fingerprint',
+        summary:
+          'Multi-biometric attendance and access control with a 4.3-inch touch screen, real face versus photo detection and chip encryption for the firmware.',
+        specs: [
+          '3,000 faces, 4,000 fingerprints and 10,000 ID cards',
+          '1,00,000 transactions',
+          'TCP/IP, RS232/485 and USB host',
+          'Optional Wi-Fi, 3G, Mifare card and battery backup',
+        ],
+        brochure: '/brochures/essl/uface-302.pdf',
+        image: '/products/essl/uface-302.jpg',
+      },
+    ],
+  },
 ]
