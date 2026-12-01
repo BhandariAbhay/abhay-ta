@@ -202,4 +202,153 @@ export const deviceCategories: DeviceCategory[] = [
       },
     ],
   },
+  {
+    brand: 'essl',
+    slug: 'advanced-ai-biometric-devices',
+    title: 'Advanced AI biometric devices',
+    description:
+      'AiFace terminals with advanced face recognition, anti-spoofing and touch screens, with a brochure for each model.',
+    devices: [
+      {
+        name: 'AiFace Mercury',
+        type: 'AI face recognition',
+        summary:
+          'Compact 2.8-inch touch screen face recognition terminal with access control, recognising faces up to 2 m away at wide angles.',
+        specs: [
+          '800 faces and 800 users',
+          '1,50,000 transactions',
+          'Face recognition in 1 second or less',
+          'TCP/IP and Wi-Fi, works with eTimeTracklite',
+        ],
+        brochure: '/brochures/essl/aiface-mercury.pdf',
+        image: '/products/essl/aiface-mercury.jpg',
+      },
+      {
+        name: 'AiFace Pluto',
+        type: 'AI face recognition',
+        summary:
+          'Hybrid terminal with a 4-inch touch screen, visible light face recognition, a binocular camera and card module options.',
+        specs: [
+          '1,000 faces and 1,000 cards',
+          '1,50,000 transactions',
+          'Recognises faces up to 2 m away, in 1 second or less',
+          'TCP/IP, Wi-Fi, Wiegand and RS485',
+        ],
+        brochure: '/brochures/essl/aiface-pluto.pdf',
+        image: '/products/essl/aiface-pluto.jpg',
+      },
+      {
+        name: 'AiFace Magnum Lite',
+        type: 'AI face recognition',
+        summary:
+          'Compact 2.4-inch touch screen terminal with face recognition, RFID card and password verification.',
+        specs: [
+          '1,500 faces and 10,000 cards',
+          '2,00,000 logs',
+          'Face recognition from 0.3 m to 1.2 m',
+          'TCP/IP and optional Wi-Fi, works with eTimeTracklite',
+        ],
+        brochure: '/brochures/essl/aiface-magnum-lite.pdf',
+        image: '/products/essl/aiface-magnum-lite.jpg',
+      },
+      {
+        name: 'AiFace Magnum',
+        type: 'AI face + fingerprint',
+        summary:
+          'IP65 dust and water resistant terminal with face, fingerprint and RFID, a 2.4-inch touch screen and an on-board web server for setup.',
+        specs: [
+          '1,500 faces, 5,000 fingerprints and 10,000 cards',
+          '2,00,000 transactions',
+          'IP65 rating, works from -5°C to 45°C',
+          'Face recognition from 0.5 m to 2 m',
+        ],
+        brochure: '/brochures/essl/aiface-magnum.pdf',
+        image: '/products/essl/aiface-magnum.jpg',
+      },
+      {
+        name: 'AiFace Orcus',
+        type: 'AI face + fingerprint',
+        summary:
+          'Terminal with a 2.4-inch screen and face, fingerprint, card and password verification.',
+        specs: [
+          '1,500 faces, 3,000 fingerprints and 3,000 cards',
+          '1,50,000 transactions',
+          'Face verification in under 0.35 seconds, from 30 cm to 200 cm',
+          'TCP/IP, Wi-Fi and USB',
+        ],
+        brochure: '/brochures/essl/aiface-orcus.pdf',
+        image: '/products/essl/aiface-orcus.jpg',
+      },
+      {
+        name: 'AiFace Eris',
+        type: 'AI face + fingerprint',
+        summary:
+          '4-inch touch screen terminal with face, fingerprint, card and password verification and a 2MP binocular camera.',
+        specs: [
+          '3,000 faces, 3,000 fingerprints and 3,000 cards',
+          '2,00,000 transactions',
+          'Face verification in under 0.35 seconds',
+          'TCP/IP, Wi-Fi, Wiegand and RS485',
+        ],
+        brochure: '/brochures/essl/aiface-eris.pdf',
+        image: '/products/essl/aiface-eris.jpg',
+      },
+      {
+        name: 'AiFace Mars',
+        type: 'AI face recognition',
+        summary:
+          '5-inch touch screen face recognition terminal with an HID card reader and protection against photo, video and 3D mask attacks.',
+        specs: [
+          '3,000 faces and 3,000 HID cards',
+          '1,50,000 transactions',
+          'Recognition in 1 second or less',
+          'TCP/IP, Wiegand, RS485 and optional Wi-Fi',
+        ],
+        brochure: '/brochures/essl/aiface-mars.pdf',
+        image: '/products/essl/aiface-mars.jpg',
+      },
+      {
+        name: 'AiFace Arion',
+        type: 'AI face + fingerprint',
+        summary:
+          '5-inch screen terminal with face, fingerprint, card and password verification, QR code reading and a 2MP low light camera.',
+        specs: [
+          '6,000 faces, 6,000 fingerprints and 10,000 cards',
+          '2,00,000 transactions',
+          'Fingerprint in under 0.3 seconds, face in under 1 second',
+          'TCP/IP, Wi-Fi, Wiegand and RS485',
+        ],
+        brochure: '/brochures/essl/aiface-arion.pdf',
+        image: '/products/essl/aiface-arion.jpg',
+      },
+      {
+        name: 'AiFace Jupiter',
+        type: 'AI face + fingerprint',
+        summary:
+          'Face recognition terminal with a 5-inch touch screen, fingerprint and card reader, and protection against photo, video and 3D mask attacks.',
+        specs: [
+          '6,000 faces (10,000 optional) and 6,000 fingerprints',
+          '10,000 cards and 2,00,000 transactions',
+          'Face recognition in 1 second or less',
+          'TCP/IP, Wiegand and RS485, optional Wi-Fi',
+        ],
+        brochure: '/brochures/essl/aiface-jupiter.pdf',
+        image: '/products/essl/aiface-jupiter.jpg',
+      },
+      {
+        name: 'AiFace Earth',
+        type: 'AI face recognition',
+        summary:
+          '7-inch touch screen face recognition terminal with protection against photo, video and 3D mask attacks.',
+        specs: [
+          '30,000 faces and 3,00,000 transactions',
+          'Recognition up to 2 m away, in 1 second or less',
+          'TCP/IP, USB, Wiegand and RS485',
+          'Works with eTimeTracklite',
+        ],
+        brochure: '/brochures/essl/aiface-earth.pdf',
+        image: '/products/essl/aiface-earth.jpg',
+      },
+    ],
+  },
 ]
