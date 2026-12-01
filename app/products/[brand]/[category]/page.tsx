@@ -25,7 +25,7 @@ function DeviceCard({ device }: { device: Device }) {
         <div className="relative aspect-[4/3] w-full bg-white">
           <Image
             src={device.image}
-            alt={`${device.name} fingerprint device`}
+                     alt={device.name}
             fill
             sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw"
             className="object-contain p-4"
